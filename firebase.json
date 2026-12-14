@@ -1,0 +1,63 @@
+{
+  "hosting": {
+    "site": "peptides-for-weight-loss",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "trailingSlash": true,
+    "redirects": [
+      {
+        "source": "/order",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      },
+      {
+        "source": "/order/",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      },
+      {
+        "source": "/order/index.html",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      },
+      {
+        "source": "/order-product",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      },
+      {
+        "source": "/order-product/",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      },
+      {
+        "source": "/order-product/index.html",
+        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "type": 302
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}
