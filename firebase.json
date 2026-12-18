@@ -1,3 +1,4 @@
+
 {
   "hosting": {
     "site": "peptides-for-weight-loss",
@@ -11,32 +12,32 @@
     "redirects": [
       {
         "source": "/order",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       },
       {
         "source": "/order/",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       },
       {
         "source": "/order/index.html",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       },
       {
         "source": "/order-product",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       },
       {
         "source": "/order-product/",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       },
       {
         "source": "/order-product/index.html",
-        "destination": "https://almapeptides.com/shop/?utm_source=alexseo&utm_medium=reels",
+        "destination": "https://almapeptides.com/shop/?cat=weight-loss&utm_source=alexseo&utm_medium=reels",
         "type": 302
       }
     ],
